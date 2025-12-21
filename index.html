@@ -1,498 +1,555 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="dark-blue">
+<html lang="tr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fatih ÇİL - Bilgisayar Mühendisi</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Fatih ÇİL | Bilgisayar Mühendisi & AI Uzmanı</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="theme-switcher">
-        <button class="theme-btn" data-theme="dark-blue" style="background: linear-gradient(45deg, #0a192f, #112240)"></button>
-        <button class="theme-btn" data-theme="purple-dark" style="background: linear-gradient(45deg, #2d1950, #4a266a)"></button>
-        <button class="theme-btn" data-theme="dark-green" style="background: linear-gradient(45deg, #1a2f1c, #2c4a2e)"></button>
-        <button class="theme-btn" data-theme="dark-red" style="background: linear-gradient(45deg, #2d1517, #4a2629)"></button>
-        <button class="theme-btn" data-theme="light" style="background: linear-gradient(45deg, #f5f5f5, #e0e0e0)"></button>
-    </div>
 
-    <div class="container">
-        <aside class="sidebar">
-            <div class="profile">
-                <div class="profile-bg"></div>
-                <div class="profile-image">
-                    <img src="profile.png" alt="Fatih ÇİL">
-                </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">Fatih<span style="color:var(--accent-primary)">.</span>Çil</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">Hakkımda</a>
+                <a href="#skills" class="nav-link">Yetenekler</a>
+                <a href="#experience" class="nav-link">Deneyim</a>
+                <a href="#projects" class="nav-link">Projeler</a>
+                <a href="#certificates" class="nav-link">Sertifikalar</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h2>Merhaba, Ben</h2>
                 <h1>Fatih ÇİL</h1>
-                <p class="title">Bilgisayar Mühendisi</p>
-                <p class="subtitle">Veri Bilimi ve Yapay Zeka Y.L.<br> (Tez Aşamasında)</p>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/fatihcil/" target="_blank" class="social-btn">
-                        <i class="fab fa-linkedin-in"></i>
+                <div class="hero-description">
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <br><br>
+                    Yapay Zeka ve Veri Bilimi alanında akademik derinliğe sahip, sistem ve ağ yönetiminde tecrübeli
+                    Bilgisayar Mühendisi. Geleneksel IT altyapılarını yapay zeka ile geleceğe taşıyorum.
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> İletişime Geç
                     </a>
-                    <a href="https://github.com/Fatih-Cil" target="_blank" class="social-btn">
-                        <i class="fab fa-github"></i>
-                    </a>
+
                 </div>
             </div>
-
-            <section class="contact-info">
-                <h2><i class="fas fa-address-card"></i> İletişim</h2>
-                <div class="contact-grid">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>fatihcil34@gmail.com</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+90 532 321 03 XX</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Erenler–Sakarya/Türkiye</span>
-                    </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="hero-blob"></div>
+                <div class="profile-img-container">
+                    <img src="profile.png" alt="Fatih Çil Profile">
                 </div>
-            </section>
+            </div>
+        </div>
+    </section>
 
-            <section class="skills">
-                
-				<h2><i class="fas fa-robot"></i> AI & Machine Learning</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-brain"></i></div>
-                        <span>Deep Learning</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-comments"></i></div>
-                        <span>LLM</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-tensorflow-original"></i></div>
-                        <span>TensorFlow</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
-                        <span>Machine Learning</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-pytorch-original"></i></div>
-                        <span>PyTorch</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-eye"></i></div>
-                        <span>Computer Vision</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-language"></i></div>
-                        <span>NLP</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-flask"></i></div>
-                        <span>Scikit-learn</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                </div>
-
-				<h2><i class="fas fa-chart-bar"></i> Data Science & Analysis</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-database"></i></div>
-                        <span>Data Science</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-table"></i></div>
-                        <span>Pandas</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-calculator"></i></div>
-                        <span>NumPy</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
-                        <span>Data Visualization</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                </div>
-
-				<h2><i class="fas fa-server"></i> System & Network</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-linux-plain"></i></div>
-                        <span>Linux<br>(Suse, Red Hat, Ubuntu, CentOS)</span>
-                        <div class="skill-level expert">Uzman</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-windows8-plain"></i></div>
-                        <span>Windows Server<br>(2012–2019)</span>
-                        <div class="skill-level expert">Uzman</div>
-                    </div>
-					<div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-vsphere-plain"></i></div>
-                        <span>Virtualization<br>(VM, Hyper-V)</span>
-                        <div class="skill-level expert">Uzman</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
-                        <span>Network Management<br>(AD, GPO, FS, PS)</span>
-                        <div class="skill-level advanced">İleri Seviye</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-ethernet"></i></div>
-                        <span>LAN / WAN<br>(Cisco, HP, UniFi)</span>
-                        <div class="skill-level advanced">İleri Seviye</div>
-                    </div>
-					<div class="skill-card">
-                        <div class="skill-icon"><i class="fas fa-cloud-download"></i></div>
-                        <span>Backup<br>(Veeam, RMAN Acr.)</span>
-                        <div class="skill-level advanced">Uzman</div>
-                    </div>
-                </div>
-
-                <h2><i class="fas fa-database"></i> Database</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-microsoftsqlserver-plain"></i></div>
-                        <span>MsSQL</span>
-                        <div class="skill-level expert">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-oracle-plain"></i></div>
-                        <span>Oracle</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-mysql-plain"></i></div>
-                        <span>MySQL</span>
-                        <div class="skill-level advanced">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-postgresql-plain"></i></div>
-                        <span>PostgreSQL</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                </div>
-				
-				<h2><i class="fas fa-shield-alt"></i> Security</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="fab fa-fort-awesome"></i></div>
-                        <span>Fortinet FW</span>
-                        <div class="skill-level expert">Uzman</div>
-                    </div>
-					<div class="skill-card">
-						
-                        <div class="skill-icon"><i class="fa fa-shield"></i></div>
-                        <span>VPN<br>(S2S, IPsec, L2TP)</span>
-                        <div class="skill-level expert">Uzman</div>
-                    </div>
-                </div>
-
-                <h2><i class="fas fa-code"></i> Software Development</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-csharp-plain"></i></div>
-                        <span>C#</span>
-                        <div class="skill-level expert">Çok İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-dotnetcore-plain"></i></div>
-                        <span>ASP.NET MVC</span>
-                        <div class="skill-level expert">Çok İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-dot-net-plain"></i></div>
-                        <span>Entity Framework</span>
-                        <div class="skill-level advanced">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-python-plain"></i></div>
-                        <span>Python</span>
-                        <div class="skill-level intermediate">İyi</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-java-plain"></i></div>
-                        <span>Java</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-angularjs-plain"></i></div>
-                        <span>Angular</span>
-                        <div class="skill-level intermediate">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-cplusplus-plain"></i></div>
-                        <span>C/C++</span>
-                        <div class="skill-level basic">Orta</div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="devicon-swift-plain"></i></div>
-                        <span>Swift</span>
-                        <div class="skill-level basic">Başlangıç</div>
-                    </div>
-                </div>
-
-                
-            </section>
-        </aside>
-
-        <main class="main-content">
-            <section class="about glass-card">
-                <h2><i class="fas fa-user"></i> Hakkımda</h2>
-                <p>
-                    Sistem, ağ ve veri tabanı yönetimi alanlarında uzun yıllara dayanan deneyime sahibim. Şu anda yapay zeka ve veri bilimi yüksek lisans tez aşamasındayım; odağım, geleneksel BT altyapılarının yapay zeka tabanlı sistemlerle yeniden tasarlanması.</p>
-
-<p>Kariyerim boyunca yüksek erişilebilirlik, güvenlik ve verimlilik gerektiren sistemlerin yönetiminde aktif rol aldım. Edindiğim teknik derinliği, şimdi AI/ML tabanlı çözümlerle birleştirerek daha akıllı, öngörülü ve kendi kendini optimize eden dijital altyapılar geliştirmeye odaklanıyorum.</p>
-
-<p>Amacım; veriyle desteklenen karar sistemleri, ölçeklenebilir mimariler ve güvenli yapay zeka entegrasyonları tasarlayarak iş süreçlerine sürdürülebilir değer katmak. Yeni teknolojilere açık, disiplinler arası düşünebilen ve çözüm odaklı bir mühendis olarak, özellikle Ar-Ge, inovasyon ve yapay zeka projelerinde katkı sunmaya hazırım.
-                </p>
-            </section>
-
-            <section class="projects-section glass-card">
-                <h2><i class="fas fa-project-diagram"></i> Projeler</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Siber Tehdit Ortamlarında Anomali Tespiti için Hibrit Öğrenme Modelinin Geliştirilmesi</h3>
-                        </div>
-                        <p class="project-description">
-                            Bu tez çalışmasında, siber tehdit ortamlarında anomalilerin tespitine yönelik hibrit bir öğrenme modeli önerilmektedir. Geliştirilen model, denetimli ve denetimsiz öğrenme algoritmalarının bütünleştirilmesiyle, hem bilinen saldırı türlerini yüksek doğrulukla saptamayı hem de daha önce görülmemiş anomalileri tanımlamayı amaçlamaktadır. Çalışmada, farklı dönemlerde oluşturulmuş ve literatürde standart olarak kullanılan ağ trafiği veri setleri kullanılacaktır. Çalışmanın kapsamı, veri mühendisliği süreçleri, hibrit modelin tasarımı, eğitimi ve performans değerlendirmesi ile sınırlıdır; aktif saldırı önleme mekanizmaları ise kapsam dışındadır.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Anaconda</span>
-                            <span class="tech-tag">Jupyter Notebook</span>
-                            <span class="tech-tag">Pandas</span>
-                            <span class="tech-tag">NumPy</span>
-                            <span class="tech-tag">MATLAB</span>
-                        </div>
-                        <div class="project-status">
-                            <span class="status-badge in-progress">Devam Ediyor</span>
-                        </div>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Evrişimsel Sinir Ağları ile Beyin Tümörü Sınıflandırması: AlexNet, Klasik CNN, ResNet ve VGG Modellerinin Karşılaştırılması</h3>
-                        </div>
-                        <p class="project-description">
-                            Bu çalışmada, beyin tümörü görüntülerinin sınıflandırılmasında evrişimsel sinir ağları temelli farklı mimariler karşılaştırılmıştır. Kullanılan modeller arasında klasik Convolutional Neural Network (CNN), ResNet50, AlexNet ve VGG 16 bulunmaktadır. Mevcut çalışmalardan farklı olarak, bu çalışmada %32 oranında daha az eğitim verisi kullanılarak yüksek sınıflandırma başarısı hedeflenmiştir. Çalışma sonunda AlexNet mimarisi ile eğittilen model %97 F1-score oranı ile birinci olmuştur. Çalışmanın bir diğer önemli kazanımı, tam veri seti kullanılarak eğitim yapan diğer çalışmaların başarısına daha az veri kullanarak erişilmesidir. Verinin yetersiz olduğu alanlarda başarılı modeller eğitebilmek için gerekli olan kazanımları bu çalışmada elde edilmiştir.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Anaconda</span>
-                            <span class="tech-tag">Jupyter Notebook</span>
-                            <span class="tech-tag">Pandas</span>
-                            <span class="tech-tag">NumPy</span>
-                            <span class="tech-tag">MATLAB</span>
-                        </div>
-                        <div class="project-status">
-                            <span class="status-badge completed">Tamamlandı</span>
-                        </div>
-                    </div>
-
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>UCI Adult Veri Setinde Gelir Tahmini için Makine Öğrenmesi: Karşılaştırmalı Analiz ve Yanlılık Azaltma</h3>
-                        </div>
-                        <p class="project-description">
-                            Bu çalışma, UCI Adult veri seti kullanılarak bireylerin gelir düzeyinin 50.000 dolar üzerinde veya altında olmasının tahmin edilmesi amacıyla farklı makine öğrenmesi algoritmalarının karşılaştırmalı analizini sunmaktadır. RandomForest, XGBoost, LightGBM, Logistic Regression ve SVM algoritmaları kullanılarak model performansı değerlendirilmiştir. Veri ön işleme aşamasında eksik veriler doldurulmuş, aykırı ve uç değerler tespit edilerek veri setinden çıkarılmıştır. Ayrıca sınıf dengesizliğinin neden olduğu model yanlılığını azaltmak amacıyla farklı örneklem büyüklükleri ve test oranları denenmiştir. Model performansı, doğruluk (Accuracy) ve F1-macro skorları ile ölçülmüş, en yüksek başarı XGBoost algoritması ile %86 doğruluk oranına ulaşarak elde edilmiştir. Çalışma, gelir tahmini problemlerinde veri ön işleme ve yanlılık azaltma tekniklerinin önemini vurgulamakta ve daha adil makine öğrenmesi modellerinin geliştirilmesine katkı sağlamaktadır.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Anaconda</span>
-                            <span class="tech-tag">Jupyter Notebook</span>
-                            <span class="tech-tag">Pandas</span>
-                            <span class="tech-tag">NumPy</span>
-                            <span class="tech-tag">MATLAB</span>
-                        </div>
-                        <div class="project-status">
-                            <span class="status-badge completed">Tamamlandı</span>
-                        </div>
-                    </div>
-
-                    
-
-                    
-                    
-
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>CNN TABANLI MİMARİLER İLE KATI ATIKLARIN AYRIŞTIRILMASI</h3>
-                        </div>
-                        <p class="project-description">
-                            Bu çalışmada, kaggle.com üzerinden elde edilen ve 6 sınıftan oluşan, toplamda 4650 adet katı atık görselinin olduğu veri seti kullanılmıştır. Dört farklı CNN tabanlı algoritmalar kullanılarak yapılan çalışmada, her modele ait hiperparemetre değerleri, konvolüsyon ve tam bağımlı katman sayılarındaki nöron miktarı, dropout değerleri ve eğitim süreleri titizlikle kayıt altına alınmıştır. Çalışma sonunda test verisi üzerinde en iyi performansı %94’lük bir başarı ile ResNet50 mimarisi sağlamıştır. Oluşturduğumuz bu modelin katı atık ayrıştırma görevinde kullanılabileceği rahatlıkla söylenebilir.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Anaconda</span>
-                            <span class="tech-tag">Jupyter Notebook</span>
-                            <span class="tech-tag">Pandas</span>
-                            <span class="tech-tag">NumPy</span>
-                            <span class="tech-tag">MATLAB</span>
-                        </div>
-                        <div class="project-status">
-                            <span class="status-badge completed">Tamamlandı</span>
-                        </div>
-                    </div>
-
-                    
-                </div>
-            </section>
-
-            <div class="grid-container">
-                <section class="experience-section glass-card">
-                    <h2><i class="fas fa-briefcase"></i> İş Deneyimi</h2>
-                    <div class="timeline modern">
-                        <div class="timeline-item">
-                            <div class="timeline-date">09.2022 - 08.2023</div>
-                            <div class="timeline-content">
-                                <h3>Uzman Danışman</h3>
-                                <h4>BTC Bilişim Hizmetleri A.Ş. | İstanbul</h4>
-                                <ul>
-                                    <li>Linux kurulum, hata yakalama ve sorun giderme (Suse, Ubuntu, Redhat)</li>
-                                    <li>MsSQL DBA olarak veri tabanı kurulum, sorun giderme ve yedekleme</li>
-                                    <li>Oracle DBA olarak veri tabanı kurulum, sorun giderme ve performans izleme</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-date">09.2011 - 10.2021</div>
-                            <div class="timeline-content">
-                                <h3>Bilgi İşlem Takım Lideri</h3>
-                                <h4>KVK Teknik Servis Hiz. A.Ş. | İstanbul</h4>
-                                <ul>
-                                    <li>Fiziksel ve sanal sunucuların aktif olarak çalışmasını sağlama</li>
-                                    <li>Network alt yapı sorun giderme ve iyileştirme çalışmaları</li>
-                                    <li>Firewall cihazlarının konfigürasyon ve güncellemelerini yapma</li>
-                                    <li>Yeni şube açılışlarında gerekli olan tüm altyapı ve donanım gereksinimlerinin belirlenerek hazır hale getirilmesi</li>
-                                    <li>Opex ve capex bütçe giderlerinin takibi ve yeni bütçenin oluşturulması</li>
-                                    <li>Envanter takibi ve yeni teknolojilerin sisteme kazandırılması</li>
-                                    <li>Kamera ve santral hizmetinde sorun giderme ve yönetimi</li>
-                                    <li>Ekip liderliği ve kariyer gelişimi mentorluğu</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-date">10.2009 - 09.2010</div>
-                            <div class="timeline-content">
-                                <h3>Teknik Danışman</h3>
-                                <h4>DT MOBİL | İstanbul</h4>
-                                <ul>
-                                    <li>Yurtdışındaki teknolojilerin takibi ve test edilmesi</li>
-                                    <li>Kurumsal ihtiyaçlara çözüm üreten yazılımların Türkiye'ye getirilmesi ve entegrasyonu</li>
-                                    <li>Fuar ve seminer etkinliklerinde ürünlerin tanıtılması</li>
-                                    <li>Yazılım ve donanım ürünlerinin yeni firmalarda demo ve kurulum çalışmaları</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-date">05.2006 - 05.2009</div>
-                            <div class="timeline-content">
-                                <h3>Network Destek Uzmanı</h3>
-                                <h4>MASG Bilgi Teknolojileri | İstanbul</h4>
-                                <ul>
-                                    <li>Anlaşma kapsamında network alt yapı kurulumları</li>
-                                    <li>Veri güvenliği ve sistemlerin işleyişinin sağlanması</li>
-                                    <li>Exchange sunucu hizmeti verilerek ortak mail servisi sağlanması</li>
-                                    <li>Yeni teknolojilerin anlaşmalı firmalara ileterek kurulum ve danışmanlık</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="education-section glass-card">
-                    <h2><i class="fas fa-graduation-cap"></i> Eğitim</h2>
-                    <div class="timeline modern">
-                        <div class="timeline-item">
-                            <div class="timeline-date">2024 - Devam Ediyor (Tez Aşamasında)</div>
-                            <div class="timeline-content">
-                                <h3>Yüksek Lisans - Veri Bilimi ve Yapay Zeka (3.81)</h3>
-                                <h4>Sakarya Üniversitesi</h4>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-date">2019 - 2022</div>
-                            <div class="timeline-content">
-                                <h3>Lisans - Bilgisayar Mühendisliği (3.71)</h3>
-                                <h4>Ahmet Yesevi Üniversitesi</h4>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">KİMDİR BU MÜHENDİS?</span>
+                <h2 class="section-title">Hakkımda</h2>
             </div>
 
-            <div class="grid-container">
-                <section class="certificates-section glass-card">
-                    <h2><i class="fas fa-certificate"></i> Sertifikalar</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        Sistem, ağ ve veri tabanı yönetimi alanlarında uzun yıllara dayanan deneyime sahibim. Şu anda
+                        <strong>Yapay Zeka ve Veri Bilimi</strong> yüksek lisans eğitimimde tez aşamasındayım; ana
+                        odağım, hibrit modeller ile siber güvenlik anomalilerini tespit etmek.
+                    </p>
+                    <p>
+                        Yüksek erişilebilirlik ve güvenlik gerektiren sistemlerde aktif rol aldım. Şimdi ise bu teknik
+                        derinliği AI/ML tabanlı rasyonel çözümlerle birleştirerek, "akıllı" ve kendi kendini yönetebilen
+                        altyapılar tasarlıyorum.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div class="glass-card stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Yıl Tecrübe</span>
+                        </div>
+                        <div class="glass-card stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Büyük Ölçekli Proje</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card reveal" style="padding: 30px;">
+                    <h3 style="margin-bottom: 20px; color: var(--accent-primary);">İlgi ve Odak Alanlarım</h3>
                     <ul class="certificate-list">
-						<li>Fundamentals of MCP of The MCP Course (Hugging Face 2025)</li>
-						<li>Proje Yönetimi ve Planlama (Türkcell 2025)</li>
-						<li>Finansal Okuryazarlık ve Kaynak Yönetimi (Türkcell 2025)</li>
-                        <li>Büyük Veri Ekosisteminde Yapay Zekâ Destekli Veri Yönetimi ve Raporlama (Tübitak 2024)</li>
-                        <li>Adım Adım Liderlik (KVK 2017)</li>
-                        <li>İleri Seviye Liderlik (Türkcell 2017)</li>
-                        <li>Temel Liderlik Becerileri (Türkcell 2017)</li>
-                        <li>İş Planlama ve Bütünsel Bakış (Özden OSGB 2017)</li>                        
-                        <li>Certified Information Systems Security Professional-CISSP (Academiytech 2017)</li>
-                        <li>VMware Troubleshooting Workshop (HP Enterprise 2017)</li>
-                        <li>VMware Install, Configure, Manage (Academiytech 2016)</li>
-                        <li>CCNA (Academiytech 2005)</li>
-                        
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-brain" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Derin Öğrenme & Yapay Zeka</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-shield-alt" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Siber Güvenlik & Anomali Tespiti</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-server" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Sistem Mimari & DevOps</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-chart-line" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Veri Analitiği</span>
+                        </li>
+                        <!-- New Items based on Certs -->
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-users-cog" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Teknoloji Liderliği & Yönetim</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-database" style="color: var(--accent-secondary); font-size: 1.2rem;"></i>
+                            <span>Büyük Veri & MLOps</span>
+                        </li>
                     </ul>
-                </section>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <section class="interests-section glass-card">
-                    <h2><i class="fas fa-heart"></i> Hobi / İlgi Alanı</h2>
-                    <ul class="interests-list">
-                        <li>Yapay zeka çalışmaları</li>
-                        <li>Yeni teknolojilerin takibi</li>
-                        <li>Doğa yürüyüşleri</li>
-                    </ul>
-                </section>
+    <!-- Skills Section -->
+    <section class="section-padding" id="skills" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">TEKNİK YETKİNLİKLER</span>
+                <h2 class="section-title">Yetenekler</h2>
             </div>
 
-            <section class="references glass-card">
-                <h2><i class="fas fa-users"></i> Referanslar</h2>
-                <ul class="references-list">
-                    <li>Bülent KUL- BTC Bilişim Hizmetleri A.Ş.</li>
-                    <li>Mikail ÇANKAYA - IFS Türkiye</li>
-                    <p class="subtitle">İletişim bilgileri istenmesi durumunda paylaşılacaktır.</p>   
-                </ul>
-            </section>
-        </main>
-    </div>
+            <div class="skills-container">
+                <!-- AI & ML -->
+                <div class="glass-card skill-category reveal">
+                    <h3><i class="fas fa-robot"></i> AI & ML</h3>
+                    <div class="skill-list">
+                        <div class="skill-pill"><i class="fas fa-chart-line"></i> Machine Learning</div>
+                        <div class="skill-pill"><i class="fas fa-brain"></i> Deep Learning</div>
+                        <div class="skill-pill"><i class="fas fa-comments"></i> LLM</div>
+                        <div class="skill-pill"><i class="devicon-tensorflow-original"></i> TensorFlow</div>
+                        <div class="skill-pill"><i class="devicon-pytorch-original"></i> PyTorch</div>
+                        <div class="skill-pill"><i class="fas fa-eye"></i> Computer Vision</div>
+                        <div class="skill-pill"><i class="fas fa-language"></i> NLP</div>
+                        <div class="skill-pill"><i class="fas fa-flask"></i> Scikit-learn</div>
+                    </div>
+                </div>
 
-    <script>
-        document.querySelectorAll('.theme-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const theme = button.getAttribute('data-theme');
-                document.documentElement.setAttribute('data-theme', theme);
-                
-                // Tercihi localStorage'a kaydet
-                localStorage.setItem('preferred-theme', theme);
-            });
-        });
+                <!-- Data Science -->
+                <div class="glass-card skill-category reveal">
+                    <h3><i class="fas fa-chart-bar"></i> Veri Bilimi</h3>
+                    <div class="skill-list">
+                        <div class="skill-pill"><i class="fas fa-database"></i> Data Science</div>
+                        <div class="skill-pill"><i class="fas fa-table"></i> Pandas</div>
+                        <div class="skill-pill"><i class="fas fa-calculator"></i> NumPy</div>
+                        <div class="skill-pill"><i class="fas fa-chart-pie"></i> Data Viz</div>
+                        <div class="skill-pill"><i class="devicon-python-plain"></i> Python</div>
+                    </div>
+                </div>
 
-        // Sayfa yüklendiğinde son seçilen temayı uygula
-        const savedTheme = localStorage.getItem('preferred-theme') || 'dark-blue';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-    </script>
+                <!-- Systems & Network -->
+                <div class="glass-card skill-category reveal">
+                    <h3><i class="fas fa-server"></i> Sistem & Network</h3>
+                    <div class="skill-list">
+                        <div class="skill-pill"><i class="devicon-linux-plain"></i> Linux (RHEL/Ubuntu)</div>
+                        <div class="skill-pill"><i class="devicon-windows8-plain"></i> Windows Srvr</div>
+                        <div class="skill-pill"><i class="fas fa-cloud"></i> Virtualization (VM/HyperV)</div>
+                        <div class="skill-pill"><i class="fas fa-save"></i> Backup (Veeam/RMAN)</div>
+                        <div class="skill-pill"><i class="fas fa-network-wired"></i> Network (Cisco/HP)</div>
+                        <div class="skill-pill"><i class="fas fa-shield-alt"></i> Fortinet</div>
+                    </div>
+                </div>
+
+                <!-- Dev & DB -->
+                <div class="glass-card skill-category reveal">
+                    <h3><i class="fas fa-code"></i> Yazılım & DB</h3>
+                    <div class="skill-list">
+                        <div class="skill-pill"><i class="devicon-python-plain"></i> Python</div>
+                        <div class="skill-pill"><i class="devicon-csharp-plain"></i> C# / .NET</div>
+                        <div class="skill-pill"><i class="devicon-java-plain"></i> Java</div>
+                        <div class="skill-pill"><i class="devicon-angularjs-plain"></i> Angular</div>
+                        <div class="skill-pill"><i class="devicon-microsoftsqlserver-plain"></i> MSSQL</div>
+                        <div class="skill-pill"><i class="devicon-oracle-plain"></i> Oracle</div>
+                        <div class="skill-pill"><i class="devicon-postgresql-plain"></i> PostgreSQL</div>
+                        <div class="skill-pill"><i class="devicon-mysql-plain"></i> MySQL</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section-padding" id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">KARİYER YOLCULUĞUM</span>
+                <h2 class="section-title">Deneyim & Eğitim</h2>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Education: Master -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 - Devam</div>
+                    <h3 class="timeline-title">Yüksek Lisans - Veri Bilimi ve Yapay Zeka</h3>
+                    <h4 class="timeline-subtitle">Sakarya Üniversitesi - GPA: 3.81</h4>
+                    <p class="timeline-desc">Tez Aşamasında: Siber tehdit ortamlarında anomali tespiti üzerine hibrit
+                        öğrenme modelleri geliştiriyorum.</p>
+                </div>
+
+                <!-- Job: BTC -->
+                <div class="timeline-item reveal expandable-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">09.2022 - 08.2023</div>
+                    <h3 class="timeline-title">Uzman Danışman</h3>
+                    <h4 class="timeline-subtitle">BTC Bilişim Hizmetleri A.Ş.</h4>
+                    <div class="timeline-desc-wrapper">
+                        <ul class="timeline-desc">
+                            <li>Linux kurulum, hata yakalama ve sorun giderme (Suse, Ubuntu, Redhat).</li>
+                            <li>MsSQL DBA olarak veri tabanı kurulum, sorun giderme ve yedekleme.</li>
+                            <li>Oracle DBA olarak veri tabanı kurulum, sorun giderme ve performans izleme.</li>
+                        </ul>
+                    </div>
+                    <button class="expand-btn">Detaylar <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <!-- Education: Bachelor -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2022</div>
+                    <h3 class="timeline-title">Lisans - Bilgisayar Mühendisliği</h3>
+                    <h4 class="timeline-subtitle">Ahmet Yesevi Üniversitesi - GPA: 3.71</h4>
+                </div>
+
+                <!-- Job: KVK -->
+                <div class="timeline-item reveal expandable-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">09.2011 - 10.2021</div>
+                    <h3 class="timeline-title">Bilgi İşlem Takım Lideri</h3>
+                    <h4 class="timeline-subtitle">KVK Teknik Servis Hiz. A.Ş.</h4>
+                    <div class="timeline-desc-wrapper">
+                        <ul class="timeline-desc">
+                            <li>Fiziksel ve sanal sunucuların aktif olarak çalışmasını sağlama.</li>
+                            <li>Network alt yapı sorun giderme ve iyileştirme çalışmaları.</li>
+                            <li>Firewall cihazlarının konfigürasyon ve güncellemelerini yapma.</li>
+                            <li>Yeni şube açılışlarında gerekli olan tüm altyapı ve donanım gereksinimlerinin
+                                belirlenerek hazır hale getirilmesi.</li>
+                            <li>Opex ve capex bütçe giderlerinin takibi ve yeni bütçenin oluşturulması.</li>
+                            <li>Envanter takibi ve yeni teknolojilerin sisteme kazandırılması.</li>
+                            <li>Kamera ve santral hizmetinde sorun giderme ve yönetimi.</li>
+                            <li>Ekip liderliği ve kariyer gelişimi mentorluğu.</li>
+                        </ul>
+                    </div>
+                    <button class="expand-btn">Detaylar <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <!-- Job: DT Mobil -->
+                <div class="timeline-item reveal expandable-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">10.2009 - 09.2010</div>
+                    <h3 class="timeline-title">Teknik Danışman</h3>
+                    <h4 class="timeline-subtitle">DT MOBİL</h4>
+                    <div class="timeline-desc-wrapper">
+                        <ul class="timeline-desc">
+                            <li>Yurtdışındaki teknolojilerin takibi ve test edilmesi.</li>
+                            <li>Kurumsal ihtiyaçlara çözüm üreten yazılımların Türkiye'ye getirilmesi ve entegrasyonu.
+                            </li>
+                            <li>Fuar ve seminer etkinliklerinde ürünlerin tanıtılması.</li>
+                            <li>Yazılım ve donanım ürünlerinin yeni firmalarda demo ve kurulum çalışmaları.</li>
+                        </ul>
+                    </div>
+                    <button class="expand-btn">Detaylar <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <!-- Job: MASG -->
+                <div class="timeline-item reveal expandable-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">05.2006 - 05.2009</div>
+                    <h3 class="timeline-title">Network Destek Uzmanı</h3>
+                    <h4 class="timeline-subtitle">MASG Bilgi Teknolojileri</h4>
+                    <div class="timeline-desc-wrapper">
+                        <ul class="timeline-desc">
+                            <li>Anlaşma kapsamında network alt yapı kurulumları.</li>
+                            <li>Veri güvenliği ve sistemlerin işleyişinin sağlanması.</li>
+                            <li>Exchange sunucu hizmeti verilerek ortak mail servisi sağlanması.</li>
+                            <li>Yeni teknolojilerin anlaşmalı firmalara ileterek kurulum ve danışmanlık.</li>
+                        </ul>
+                    </div>
+                    <button class="expand-btn">Detaylar <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section-padding" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">PORTFOLYO</span>
+                <h2 class="section-title">Projeler</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3 class="project-title">Siber Anomali Tespiti (Hibrit AI)</h3>
+                    <p class="project-desc">Denetimli ve denetimsiz öğrenme algoritmalarını birleştirerek ağ
+                        trafiğindeki siber saldırı ve anomalileri tespit eden hibrit model çalışması.</p>
+                    <div class="project-tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">Tez</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="project-title">Beyin Tümörü Sınıflandırması</h3>
+                    <p class="project-desc">AlexNet, ResNet ve VGG gibi CNN modelleri karşılaştırılarak, %32 daha az
+                        veri ile %97 F1-score başarısına sahip model geliştirildi.</p>
+                    <div class="project-tech-stack">
+                        <span class="tech-tag">Deep Learning</span>
+                        <span class="tech-tag">CNN</span>
+                        <span class="tech-tag">Tensorflow</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="project-title">Gelir Tahmini Analizi</h3>
+                    <p class="project-desc">UCI Adult veriseti üzerinde XGBoost, LightGBM gibi algoritmalarla gelir
+                        tahmini. Yanlılık azaltma teknikleri ile %86 doğruluk sağlandı.</p>
+                    <div class="project-tech-stack">
+                        <span class="tech-tag">XGBoost</span>
+                        <span class="tech-tag">Machine Learning</span>
+                        <span class="tech-tag">Data Analysis</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="project-title">Katı Atık Ayrıştırma (CNN)</h3>
+                    <p class="project-desc">4650 görsel içeren veriseti ile farklı CNN mimarileri eğitildi. ResNet50
+                        mimarisi ile %94 başarı oranına ulaşıldı.</p>
+                    <div class="project-tech-stack">
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">ResNet50</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Certificates Section -->
+        <section class="section-padding" id="certificates">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">BAŞARILAR & YETKİNLİKLER</span>
+                    <h2 class="section-title">Sertifikalar</h2>
+                </div>
+
+                <div class="certificates-grid">
+                    <!-- 2025 -->
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="cert-info">
+                            <h3>Fundamentals of MCP</h3>
+                            <p>Hugging Face 2025</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-tasks"></i></div>
+                        <div class="cert-info">
+                            <h3>Proje Yönetimi ve Planlama</h3>
+                            <p>Türkcell 2025</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-coins"></i></div>
+                        <div class="cert-info">
+                            <h3>Finansal Okuryazarlık</h3>
+                            <p>Türkcell 2025</p>
+                        </div>
+                    </div>
+
+                    <!-- 2024 -->
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-database"></i></div>
+                        <div class="cert-info">
+                            <h3>Big Data AI Management</h3>
+                            <p>Tübitak 2024</p>
+                        </div>
+                    </div>
+
+                    <!-- 2017 -->
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div class="cert-info">
+                            <h3>Adım Adım Liderlik</h3>
+                            <p>KVK 2017</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="cert-info">
+                            <h3>İleri Seviye Liderlik</h3>
+                            <p>Türkcell 2017</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-users"></i></div>
+                        <div class="cert-info">
+                            <h3>Temel Liderlik Becerileri</h3>
+                            <p>Türkcell 2017</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="cert-info">
+                            <h3>İş Planlama ve Bütünsel Bakış</h3>
+                            <p>Özden OSGB 2017</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-user-shield"></i></div>
+                        <div class="cert-info">
+                            <h3>CISSP Security Pro</h3>
+                            <p>Academiytech 2017</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-tools"></i></div>
+                        <div class="cert-info">
+                            <h3>VMware Troubleshooting</h3>
+                            <p>HP Enterprise 2017</p>
+                        </div>
+                    </div>
+
+                    <!-- Older -->
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-server"></i></div>
+                        <div class="cert-info">
+                            <h3>VMware Install, Configure</h3>
+                            <p>Academiytech 2016</p>
+                        </div>
+                    </div>
+                    <div class="glass-card certificate-item reveal">
+                        <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+                        <div class="cert-info">
+                            <h3>CCNA</h3>
+                            <p>Academiytech 2005</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-padding" id="contact" style="background: rgba(255,255,255,0.02);">
+            <div class="container contact-container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">TANIŞALIM</span>
+                    <h2 class="section-title">İletişim</h2>
+                    <p style="margin-top:20px; color: var(--text-secondary);">
+                        Yapay zeka projeleri, sistem mimarisi önerileri veya sadece tanışmak için bana ulaşabilirsiniz.
+                    </p>
+                </div>
+
+                <div class="contact-cards reveal">
+                    <a href="mailto:fatihcil34@gmail.com" class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Email</h3>
+                            <span>fatihcil34@gmail.com</span>
+                        </div>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/fatihcil/" target="_blank" class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>LinkedIn</h3>
+                            <span>Fatih ÇİL</span>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Fatih-Cil" target="_blank" class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>GitHub</h3>
+                            <span>@Fatih-Cil</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <p class="footer-text">
+                    &copy; 2025 Fatih ÇİL. Designed & Built with <i class="fas fa-heart"></i> and AI.
+                </p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
 </body>
-</html> 
+
+</html>
