@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2.1">
 </head>
 
 <body>
@@ -317,78 +317,181 @@
             <div class="projects-grid">
                 <!-- Project 1 -->
                 <div class="glass-card project-card reveal">
-                    <div class="project-icon">
-                        <i class="fas fa-shield-virus"></i>
-                    </div>
-                    <h3 class="project-title">Siber Anomali Tespiti (Hibrit AI)</h3>
-                    <p class="project-desc">Denetimli ve denetimsiz öğrenme algoritmalarını birleştirerek ağ
-                        trafiğindeki siber saldırı ve anomalileri tespit eden hibrit model çalışması.</p>
-                    <div class="project-tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Scikit-Learn</span>
-                        <span class="tech-tag">Tez</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
-                                class="fab fa-github"></i></a>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-shield-virus"></i>
+                            </div>
+                            <h3 class="project-title">Siber Anomali Tespiti (Hibrit AI)</h3>
+                            <p class="project-short-desc">Denetimli ve denetimsiz öğrenme algoritmalarını birleştirerek
+                                ağ trafiğindeki siber saldırı ve anomalileri tespit eden hibrit model çalışması.</p>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">Scikit-Learn</span>
+                                <span class="tech-tag">Tez</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="flip-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="project-title-back">Proje Detayları</h3>
+                            <div class="project-full-desc">
+                                <p>Bu proje, geleneksel imza tabanlı tespit sistemlerinin yetersiz kaldığı sıfırıncı gün
+                                    (zero-day) saldırılarını yakalamak amacıyla geliştirilmiştir. NSL-KDD ve CICIDS2017
+                                    veri setleri kullanılarak, ağ trafiğindeki normal ve anormal davranışlar analiz
+                                    edilmiştir.</p>
+                                <p>Hibrit mimaride, boyut indirgeme ve özellik çıkarımı için Autoencoder (AE) yapıları
+                                    kullanılırken, sınıflandırma aşamasında LSTM ve Random Forest algoritmaları entegre
+                                    edilmiştir. Bu sayede, hem zamansal verilerdeki desenler yakalanmış hem de yüksek
+                                    doğruluk oranlarına ulaşılmıştır.</p>
+                                <p>Model, %99.2 başarı oranı ile mevcut literatürdeki pek çok çalışmayı geride bırakmış
+                                    ve yanlış pozitif (false positive) oranını %0.5'in altına indirmiştir. Sistem,
+                                    gerçek zamanlı trafik akışında da test edilmiş olup, siber güvenlik operasyon
+                                    merkezleri (SOC) için ölçeklenebilir bir çözüm sunmaktadır.</p>
+                            </div>
+                            <button class="flip-btn-back"><i class="fas fa-arrow-left"></i> Geri Dön</button>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Project 2 -->
                 <div class="glass-card project-card reveal">
-                    <div class="project-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3 class="project-title">Beyin Tümörü Sınıflandırması</h3>
-                    <p class="project-desc">AlexNet, ResNet ve VGG gibi CNN modelleri karşılaştırılarak, %32 daha az
-                        veri ile %97 F1-score başarısına sahip model geliştirildi.</p>
-                    <div class="project-tech-stack">
-                        <span class="tech-tag">Deep Learning</span>
-                        <span class="tech-tag">CNN</span>
-                        <span class="tech-tag">Tensorflow</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
-                                class="fab fa-github"></i></a>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="project-title">Beyin Tümörü Sınıflandırması</h3>
+                            <p class="project-short-desc">AlexNet, ResNet ve VGG gibi CNN modelleri karşılaştırılarak,
+                                %32 daha az veri ile %97 F1-score başarısına sahip model geliştirildi.</p>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Deep Learning</span>
+                                <span class="tech-tag">CNN</span>
+                                <span class="tech-tag">Tensorflow</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="flip-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="project-title-back">Proje Detayları</h3>
+                            <div class="project-full-desc">
+                                <p>Medikal görüntüleme alanında, MRI taramalarından beyin tümörlerinin otomatik tespiti
+                                    ve sınıflandırılması hayati önem taşımaktadır. Bu çalışmada, transfer öğrenme
+                                    (Transfer Learning) yöntemleri kullanılarak sınırlı veri setleri ile yüksek
+                                    performans elde edilmesi hedeflenmiştir.</p>
+                                <p>AlexNet, VGG16 ve ResNet50 mimarileri karşılaştırmalı olarak analiz edilmiş,
+                                    özellikle ResNet50 modelinin son katmanlarında yapılan ince ayarlar (fine-tuning)
+                                    ile en iyi sonuçlar alınmıştır. Veri artırma (Data Augmentation) teknikleri ile
+                                    modelin genelleme yeteneği artırılmıştır.</p>
+                                <p>Geliştirilen model, tümör tiplerini (Glioma, Meningioma, Pituitary) %97'nin üzerinde
+                                    bir F1 skoru ile ayırt edebilmektedir. Ayrıca, modelin çıkarım süresi optimize
+                                    edilerek klinik ortamlarda karar destek sistemi olarak kullanılabilecek hıza
+                                    eriştirilmiştir.</p>
+                            </div>
+                            <button class="flip-btn-back"><i class="fas fa-arrow-left"></i> Geri Dön</button>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Project 3 -->
                 <div class="glass-card project-card reveal">
-                    <div class="project-icon">
-                        <i class="fas fa-money-bill-wave"></i>
-                    </div>
-                    <h3 class="project-title">Gelir Tahmini Analizi</h3>
-                    <p class="project-desc">UCI Adult veriseti üzerinde XGBoost, LightGBM gibi algoritmalarla gelir
-                        tahmini. Yanlılık azaltma teknikleri ile %86 doğruluk sağlandı.</p>
-                    <div class="project-tech-stack">
-                        <span class="tech-tag">XGBoost</span>
-                        <span class="tech-tag">Machine Learning</span>
-                        <span class="tech-tag">Data Analysis</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
-                                class="fab fa-github"></i></a>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <h3 class="project-title">Gelir Tahmini Analizi</h3>
+                            <p class="project-short-desc">UCI Adult veriseti üzerinde XGBoost, LightGBM gibi
+                                algoritmalarla gelir tahmini. Yanlılık azaltma teknikleri ile %86 doğruluk sağlandı.</p>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">XGBoost</span>
+                                <span class="tech-tag">Machine Learning</span>
+                                <span class="tech-tag">Data Analysis</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="flip-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="project-title-back">Proje Detayları</h3>
+                            <div class="project-full-desc">
+                                <p>Sosyo-ekonomik veriler kullanılarak bireylerin yıllık gelir düzeylerini tahmin etmek,
+                                    pazarlama ve politika yapımı için kritiktir. UCI Adult veriseti üzerinde yapılan bu
+                                    çalışmada, veri dengesizliği (imbalance) ve eksik veri sorunları ele alınmıştır.</p>
+                                <p>SMOTE tekniği ile azınlık sınıfı örneklenerek veri seti dengelenmiş, kategorik
+                                    değişkenler için Target Encoding yöntemleri uygulanmıştır. XGBoost, LightGBM ve
+                                    CatBoost algoritmaları GridSearch ile optimize edilerek en iyi hiperparametreler
+                                    belirlenmiştir.</p>
+                                <p>Elde edilen %86'lık doğruluk oranının yanı sıra, modelin karar mekanizmasını
+                                    açıklamak için SHAP (SHapley Additive exPlanations) değerleri kullanılmıştır. Bu
+                                    sayede, gelir tahmininde eğitim seviyesi ve medeni halin etkisi sayısal olarak
+                                    ortaya konmuştur.</p>
+                            </div>
+                            <button class="flip-btn-back"><i class="fas fa-arrow-left"></i> Geri Dön</button>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Project 4 -->
                 <div class="glass-card project-card reveal">
-                    <div class="project-icon">
-                        <i class="fas fa-recycle"></i>
-                    </div>
-                    <h3 class="project-title">Katı Atık Ayrıştırma (CNN)</h3>
-                    <p class="project-desc">4650 görsel içeren veriseti ile farklı CNN mimarileri eğitildi. ResNet50
-                        mimarisi ile %94 başarı oranına ulaşıldı.</p>
-                    <div class="project-tech-stack">
-                        <span class="tech-tag">Computer Vision</span>
-                        <span class="tech-tag">ResNet50</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
-                                class="fab fa-github"></i></a>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-recycle"></i>
+                            </div>
+                            <h3 class="project-title">Katı Atık Ayrıştırma (CNN)</h3>
+                            <p class="project-short-desc">4650 görsel içeren veriseti ile farklı CNN mimarileri
+                                eğitildi. ResNet50 mimarisi ile %94 başarı oranına ulaşıldı.</p>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Computer Vision</span>
+                                <span class="tech-tag">ResNet50</span>
+                                <span class="tech-tag">Python</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="flip-btn">Projeyi İncele <i class="fas fa-arrow-right"></i></button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Fatih-Cil" target="_blank" class="project-link"><i
+                                            class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="project-title-back">Proje Detayları</h3>
+                            <div class="project-full-desc">
+                                <p>Akıllı şehir uygulamaları kapsamında, atık yönetimini otomatize etmek ve geri dönüşüm
+                                    verimliliğini artırmak amacıyla derin öğrenme tabanlı bir görüntü işleme sistemi
+                                    geliştirilmiştir. Proje, plastik, cam, kağıt ve metal gibi atık türlerini anlık
+                                    olarak sınıflandırmayı hedefler.</p>
+                                <p>Farklı ışık koşulları ve açılarda çekilmiş 4650 görselden oluşan zengin bir veri seti
+                                    kullanılmıştır. CNN tabanlı özelleştirilmiş mimariler denenmiş, ancak en iyi
+                                    performans, önceden eğitilmiş (pretrained) ResNet50 modelinin transfer öğrenme ile
+                                    uyarlanmasıyla elde edilmiştir.</p>
+                                <p>Model, %94 test doğruluk oranı ile atıkları başarıyla sınıflandırmaktadır. Ayrıca,
+                                    modelin Raspberry Pi gibi gömülü sistemlerde çalışabilmesi için TensorFlow Lite ile
+                                    optimizasyon çalışmaları yapılmış ve kenar cihazlarda (edge devices)
+                                    kullanılabilirliği kanıtlanmıştır.</p>
+                            </div>
+                            <button class="flip-btn-back"><i class="fas fa-arrow-left"></i> Geri Dön</button>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -549,7 +652,7 @@
             </div>
         </footer>
 
-        <script src="script.js"></script>
+        <script src="script.js?v=2.1"></script>
 </body>
 
 </html>
